@@ -3,3 +3,4 @@ This is my first Git repository.
 I am learning Git and GitHub
 I have learned git add and git commit.
 today I am learnig git diff.
+I have learned Git Clone,Fetch and Pull.
